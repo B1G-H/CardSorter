@@ -1,0 +1,299 @@
+{
+  "event": "All",
+  "characters": [
+    {
+      "id": 2901,
+      "name": "Eyjafjalla",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/2901_2c10641b6e27d53b.webp",
+          "hash": "2c10641b6e27d53b668b7406fdd6596b10dc5e86c5ef1bb2fcd0d8a7d93418fc"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/2901_cf9e3e6e40ee0e09.webp",
+          "hash": "cf9e3e6e40ee0e09412b1fcd813445d7509dab9631f6d052a1780f0b60f5beb3"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/2901_f7455e2c9fa937c3.webp",
+          "hash": "f7455e2c9fa937c37c8ff8be5966f50aa8bde2113185145d407f193393d4409f"
+        }
+      ]
+    },
+    {
+      "id": 3210,
+      "name": "Kyubey",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3210_2a855ce733b15f02.webp",
+          "hash": "2a855ce733b15f02839c3693863af9506997106f2d8ee9162edc26bc6b3131ba"
+        }
+      ]
+    },
+    {
+      "id": 3275,
+      "name": "Masamune Makabe",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3275_2054fa5fc969c3c2.webp",
+          "hash": "2054fa5fc969c3c21c3e066145d26c315425b9ce755b230e0aa24f29e0f1f0ff"
+        }
+      ]
+    },
+    {
+      "id": 3278,
+      "name": "Golden Hind",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3278_979536183695b0e3.webp",
+          "hash": "979536183695b0e3a5a36a309b672ae198b71b350b6519f0b07b807afa34598a"
+        }
+      ]
+    },
+    {
+      "id": 3407,
+      "name": "Gouden Leeuw",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3407_885e54749e5dcfea.webp",
+          "hash": "885e54749e5dcfeae64137f0a908a1a3b42da55f2166708f3979a8a7d43367c7"
+        }
+      ]
+    },
+    {
+      "id": 3703,
+      "name": "Frostleaf",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3703_c3c4eb4064b56e92.webp",
+          "hash": "c3c4eb4064b56e9208e864bdc38b523e345ae1f7c0272e5a9593f52fac58d65d"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/3703_ddf56d5d2c78ee93.webp",
+          "hash": "ddf56d5d2c78ee93d9807d8fb9cb31859b89dd8a7406283947af068769e6ca0c"
+        }
+      ]
+    },
+    {
+      "id": 3742,
+      "name": "Korekiyo Shinguji",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3742_f51226e7aa87d89f.webp",
+          "hash": "f51226e7aa87d89ffef7d323327604c435a23cc873237459177a7dcf9a5b41aa"
+        }
+      ]
+    },
+    {
+      "id": 3878,
+      "name": "Sora",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3878_3bbd9b7e423d1b5c.webp",
+          "hash": "3bbd9b7e423d1b5c1530106ad85ba291661022357d8b810b3bbd2cbc15aa33af"
+        }
+      ]
+    },
+    {
+      "id": 3879,
+      "name": "Platinum",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3879_6a0b4a6c93aeb861.webp",
+          "hash": "6a0b4a6c93aeb8616442b255b2a204ddb5e400ffb4fa8c42f0780efbd572e362"
+        }
+      ]
+    },
+    {
+      "id": 3880,
+      "name": "Blue Poison",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3880_aa50fa95ad8ae7d4.webp",
+          "hash": "aa50fa95ad8ae7d42f6fa005b8ac8cbfd7c11ec5022de29349d272a96120c173"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/3880_88b757840d38c9a9.webp",
+          "hash": "88b757840d38c9a9d9b1fdfef9bdb18478ba22fb35b3612c662b7b8d86a95cb2"
+        }
+      ]
+    },
+    {
+      "id": 3959,
+      "name": "Goldenglow",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3959_7b29d6a24cf5b5ae.webp",
+          "hash": "7b29d6a24cf5b5aeeae5e30ce689ae17e3ff4c5e278fc9404f1967cfa2efd8d2"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/3959_f7f5c370d39f7612.webp",
+          "hash": "f7f5c370d39f76127df4d41e6fbba7d6b85f3bc9b942de1187295e1c37b43025"
+        }
+      ]
+    },
+    {
+      "id": 3964,
+      "name": "Tequila",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/3964_1dee1bd85ec63b0e.webp",
+          "hash": "1dee1bd85ec63b0eda39517c45bbc49c52dd1c1d89ac3174018dafee14c96626"
+        }
+      ]
+    },
+    {
+      "id": 4166,
+      "name": "Kougyoku Ren",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4166_ecd26abb103d1833.webp",
+          "hash": "ecd26abb103d18339837cb03c62f47777f8aad02eb160f7ae5b629291787dfef"
+        }
+      ]
+    },
+    {
+      "id": 4215,
+      "name": "Suzuran",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4215_425f5439e3221f22.webp",
+          "hash": "425f5439e3221f227828628714b4523519ac38696e4a6ed1a7c3c87a62bef6de"
+        },
+        {
+          "type": "normal",
+          "file": "images/All/4215_c28319a7d9b0591c.webp",
+          "hash": "c28319a7d9b0591c407f7cea135e1ff8f3c2de40fff89679783a39ee9336611c"
+        }
+      ]
+    },
+    {
+      "id": 4298,
+      "name": "Kroos",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4298_6aa1750494d50603.webp",
+          "hash": "6aa1750494d50603a6a7cd63882c6a2dcde9bb7e1186c3323f26a21ed95b21af"
+        }
+      ]
+    },
+    {
+      "id": 4309,
+      "name": "Rosa",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4309_5442f99590a532cd.webp",
+          "hash": "5442f99590a532cd4a1652b92c827d1fdbc51094904e9b3fef3d29390caa93ee"
+        }
+      ]
+    },
+    {
+      "id": 4349,
+      "name": "Yukina",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4349_c8e8650699452eca.webp",
+          "hash": "c8e8650699452eca40e8783e22a5d0ef22df8d46bc97125751fc90e9b00eba69"
+        }
+      ]
+    },
+    {
+      "id": 4352,
+      "name": "Ceobe",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4352_fcf96f9bbc552b33.webp",
+          "hash": "fcf96f9bbc552b33fe25884fd087feb2ffdb82018444eb9d79a72f6d76e2983b"
+        }
+      ]
+    },
+    {
+      "id": 4368,
+      "name": "Ganyu",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4368_c220ae7ccc1f9387.webp",
+          "hash": "c220ae7ccc1f9387ec58d6eed9edb9fc5aaa2cbb4e3ed0744113781bf314022a"
+        }
+      ]
+    },
+    {
+      "id": 4388,
+      "name": "Marco Bott",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4388_8307a3d6ae5a48ac.webp",
+          "hash": "8307a3d6ae5a48ac36a35dc08772b1dd01f8af02fb12960b03a43edb931b8c8b"
+        }
+      ]
+    },
+    {
+      "id": 4459,
+      "name": "Asura",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4459_9b8ef8cff21c0761.webp",
+          "hash": "9b8ef8cff21c0761586314e5474273f4e53880186c2aeea324220be88482e019"
+        }
+      ]
+    },
+    {
+      "id": 4550,
+      "name": "Surtr",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4550_cd00f0391fe7f4b5.webp",
+          "hash": "cd00f0391fe7f4b581b7ae49dc8540ae8676752c2b4c62b65037e4ae33afc1f2"
+        }
+      ]
+    },
+    {
+      "id": 4551,
+      "name": "Mudrock",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4551_c351cf30b07badf5.webp",
+          "hash": "c351cf30b07badf56f645ee57ced6524de29feb30641b24cfaf3e3418dd934ea"
+        }
+      ]
+    },
+    {
+      "id": 4582,
+      "name": "Bagpipe",
+      "images": [
+        {
+          "type": "normal",
+          "file": "images/All/4582_4baff843b3d9b3d5.webp",
+          "hash": "4baff843b3d9b3d5f2ea078db52498183672452bd6cc77a8137cd05e4c017326"
+        }
+      ]
+    }
+  ]
+}
